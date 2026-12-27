@@ -2,7 +2,8 @@ import resumeFile from "@/assets/Rohit_ Mishra_ Resume_Quality_Engineer.pdf";
 import certificateFile from "@/assets/Rohit_ Mishra_8D_Certificate.pdf";
 import summaryFile from "@/assets/Rohit_ Mishra_Single_pag_ Summary.pdf";
 
-export const portfolio = {
+export const portfolio = {    
+  
   profile: {
     name: "Rohit Mishra",
     title: "Quality Engineer",
